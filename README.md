@@ -1,5 +1,5 @@
 # MacroPad
-A macropad made by Divit Sikand, 14 years old, for Hack Club.
+A macropad made by Divit Sikand, 14 years old, for Hack Club. A compact, 4-key inverted-T WASD gaming macropad powered by a Seeed XIAO RP2040, built for Roblox Rivals, General Roblox, and Fortnite. It features an oversized 30mm rotary encoder knob to cycle between game profiles on the fly, a 0.91" I2C OLED status screen showing the active mode, and 4 reverse-mount SK6812 MINI-E cyan underglow LEDs shining through a yellow PCB and a 3-piece frosted translucent/matte-black 3D-printed sandwich case.
 <img width="959" height="599" alt="Screenshot 2026-12-07 100451" src="https://github.com/user-attachments/assets/65a0817e-c9fc-4b8c-9a27-9704c33e3678" />
 <img width="959" height="599" alt="Screenshot 2026-12-07 095618" src="https://github.com/user-attachments/assets/d1e910ca-304a-42e7-8864-c47a28b1fd4c" />
 <img width="959" height="599" alt="Screenshot 2026-12-07 095609" src="https://github.com/user-attachments/assets/8149777d-ecca-4330-a3b6-d3f62fca2912" />
